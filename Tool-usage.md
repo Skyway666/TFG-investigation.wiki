@@ -4,11 +4,12 @@
 
 Start by downloading the latest [build avaliable](https://github.com/Skyway666/TFG-investigation/releases). 
 
-INSERT IMAGE OF RELEASE PAGE WITH MARKED LINK
+![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Downloads%200.PNG)
 
 If the link is not being downloaded, it might be because google chrome is detecting it as malicious software. Just click on the left arrow of the download tab and click "Keep", or go to your google chrome "Downloads" page (CNTRL + J) and click "Keep".
 
-INSERT IMAGES ON HOW TO FIX DOWNLOAD ISSUES
+![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Download%201.PNG)
+![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Download%202.PNG)
 
 ## Contents
 
