@@ -12,15 +12,26 @@ INSERT IMAGES ON HOW TO FIX DOWNLOAD ISSUES
 
 ## Contents
 
-If everything goes well, you should have a compressed file in your downloads folder named "Mirror vX.Y" (X and Y depend on the version of the build). Extract the contents of the .zip file, which should be "Mirror.exe"and "config.json", this are all the files that Mirror needs to work. 
+If everything goes well, you should have a compressed file in your downloads folder named "Mirror vX.Y" (X and Y depend on the version of the build). Extract the contents of the .zip file:
+
+This files are the ones needed for the library to work:
+
+- Mirror.exe
+- config.json
+
+This files are useful tu understand how the tool needs to be configured in order to work, they are an example.
+
+- /ParsedFiles/MyClass.h
+- /ParsedFiles/MyOtherClass.h
+- /GeneratedFiles
 
 IMAGE OF THE FILES
 
-If you don't know how to uncompress a .zip file you can learn how to by following this [tutorial](https://www.youtube.com/watch?v=r9hpiyzOOTY).
+If you want to, you can double click the Mirror.exe now, and make use of the tool for the first time. Notice how the "GeneratedFiles" folder, now contains two new files, with the reflection data needed for the objects in both "MyClass.h" and "MyOtherClass.h". 
 
 ## File placement
 
-You could use the tool from the downloads folder, but that is surely not something that I recommend. Choose a folder that is near your project directory, from where it is easy to write a relative path to your .h folders, since you will need to do it later.
+You could configure and use Mirror from the downloads folder, but that is surely not something that I recommend. Choose a folder that is near your project directory, from where it is easy to write a relative path to your .h folders, since you will need to do it later.
 
 Both the "Mirror.exe" and "config.json" file MUST be placed in the same folder. 
 
@@ -28,6 +39,34 @@ Both the "Mirror.exe" and "config.json" file MUST be placed in the same folder.
 Congratulations! You have successfully installed Mirror in your computer. Well done!
 
 # Configuration
+
+## Configuration file
+
+The next step is configuring Mirror. In order to do so, you need to modify the "config.json" file. You can use any text editor, my personal recomendation however is [Visual Studio Code](https://code.visualstudio.com/). There are three parameters that you need to fill:
+
+- **input-directory** (String): Relative path from the folder where Mirror is located to the folder where the .h files are located. Mirror will iterate the input folder and subfolders, through all the hierarchy, and attempt to parse the .h files to then generate the reflection library.
+
+- **output-directory**(String): Relative path from the folder where Mirror is located to the folder where the "Reflection.h" and "Reflection.cpp", the files will be generated. This files contain all the code which can be used to enable reflection capabilities. It is really important that the folder specified as output-directory EXISTS, otherwise the tool won't be able to generate the files.
+
+- **reflected-objects**(String array): This field needs to contain the name of the objects that the tool will generate reflection for.
+
+When you download the build, the "config.json" is already defined to work with the example files provided. If you have issues understanding the configuration process, you can take a look at the example files along with the "config.json".
+
+## Usage
+
+Once the tool is configured, simply double click the Miror.exe executable, and your reflection files (Refletion.h and Reflection.cpp) will be generated. Add them into your project, and you can start using Mirror in your code base.
+
+Have in mind that the generated files are only useful as long as the reflected objects are not modified. If you try to use an outdated version of the reflection files, the code will allways compile without problems, but you might run into undetermined behaviours in runtime (probably a crash).
+
+When modifying the structure of reflected objects or creating new ones that need it, make sure to update your "config.json" (if needed) and then execute Mirror.exe again. This will overwrite your reflection files, you don't need to delete them yourself.
+
+Ideally, you could generate a pipeline, where Mirror was automatically executed every time you recompile the project, so the reflection files are allways up to date, but that is up to you.
+
+
+# What's next
+
+Now that you have some code that you can use in your program, you might be wondering how to use it. For the next step in your reflective journy, be sure to check out the documentation, where you will discover all the functionalities of the library, helping you unleash the potential of Mirror!
+
 
 
 
