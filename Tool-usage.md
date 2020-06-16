@@ -42,7 +42,7 @@ Congratulations! You have successfully installed Mirror in your computer. Well d
 
 ## Configuration file
 
-The next step is configuring Mirror. In order to do so, you need to modify the "config.json" file. You can use any text editor, my personal recomendation however is [Visual Studio Code](https://code.visualstudio.com/). There are three parameters that you need to fill:
+The next step is configuring Mirror. In order to do so, you need to modify the "config.json" file. You can use any text editor, my personal recomendation however is [Visual Studio Code](https://code.visualstudio.com/). If you are not familiar with JSON, you can [learn it in 10 minutes](https://www.youtube.com/watch?v=iiADhChRriM). There are three parameters that you need to fill:
 
 - **input-directory** (String): Relative path from the folder where Mirror is located to the folder where the .h files are located. Mirror will iterate the input folder and subfolders, through all the hierarchy, and attempt to parse the .h files to then generate the reflection library.
 
