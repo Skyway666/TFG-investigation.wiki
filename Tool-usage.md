@@ -5,6 +5,7 @@
 Start by downloading the latest [build avaliable](https://github.com/Skyway666/TFG-investigation/releases). 
 
 ![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Downloads%200.PNG)
+_The image only indicates which of the links you need to click, you don't necesarily have to download the 0.2 version if there is a newer one by the time you read this_
 
 If the link is not being downloaded, it might be because google chrome is detecting it as malicious software. Just click on the left arrow of the download tab and click "Keep", or go to your google chrome "Downloads" page (CNTRL + J) and click "Keep".
 
