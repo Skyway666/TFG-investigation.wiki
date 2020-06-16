@@ -65,7 +65,7 @@ Ideally, you could generate a pipeline, where Mirror was automatically executed 
 
 # What's next
 
-Now that you have some code that you can use in your program, you might be wondering how to use it. For the next step in your reflective journy, be sure to check out the documentation, where you will discover all the functionalities of the library, helping you unleash the potential of Mirror!
+Now that you have some code that you can use in your program, you might be wondering how to use it. For the next step in your reflective journy, be sure to check out the [documentation](https://github.com/Skyway666/TFG-investigation/wiki/Runtime-library), where you will discover all the functionalities of the library, helping you unleash the potential of Mirror!
 
 
 
