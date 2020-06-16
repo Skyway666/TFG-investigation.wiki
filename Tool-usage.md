@@ -19,7 +19,7 @@ This files are the ones needed for the library to work:
 - Mirror.exe
 - config.json
 
-This files are useful tu understand how the tool needs to be configured in order to work, they are an example.
+This files are useful tu understand how the tool needs to be configured, they are an example.
 
 - /ParsedFiles/MyClass.h
 - /ParsedFiles/MyOtherClass.h
