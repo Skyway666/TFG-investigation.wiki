@@ -27,7 +27,7 @@ This files are useful tu understand how the tool needs to be configured, they ar
 - /ParsedFiles/MyOtherClass.h
 - /GeneratedFiles
 
-IMAGE OF THE FILES
+![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/File%20placement.PNG)
 
 If you want to, you can double click the Mirror.exe now, and make use of the tool for the first time. Notice how the "GeneratedFiles" folder, now contains two new files, with the reflection data needed for the objects in both "MyClass.h" and "MyOtherClass.h". 
 
