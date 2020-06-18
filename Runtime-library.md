@@ -33,4 +33,8 @@ The **TypeInfo** object is the principal source of data and interaction in Mirro
 
 What Mirror is actually generating, is not the full library, but the code that will fill each instance of TypeInfo differently, inside of the register functions. All of this instances are stored in an static array, in the **Reflection** object, which is what you need to use in order to retrieve your wanted **TypeInfo** instance.
 
-Do it by...
+In order to retrieve said instances, you'll need to call the static method "getMetadataFor(const char*)" which belongs to the **Reflection** object and returns a pointer to the TypeInfo instance:
+
+`TypeInfo* myClassMetadata = Reflection::getMetadataFor("MyClass");`
+
+
