@@ -1,0 +1,1 @@
+Here objects will be defined in a technical fasion.
