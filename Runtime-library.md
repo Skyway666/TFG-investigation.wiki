@@ -73,9 +73,60 @@ If you need the TypeDef of a property within your object, you can use `TypeInfo:
 Now we know how TypeInfo is the map of our object structure. But how can we navigate the memory of an instance? This is done by calling different methods on TypeInfo, and passing the definition of the property along a pointer to the instance that wants to be read:
 
 IMAGE OF AN EXAMPLE OF USE USING AN INSTANCE
+
 _For more information, check the PAGE WHICH I HAVEN'T MADE YET_
 
 Have in mind that all Mirror is doing is blindly reading a chunck of memory. Is the user's responsability to make sure that the type being retrieved corresponds to the variable being read. You can make sure of that by first retreiving the TypeDef of the wanted property, and then calling the appropiate function, depending on the value of TypeDef.
+
+# Methods
+
+## MethodDef
+
+Mirror supports a limited version of method reflection, where only native types are supported, both for the arguments and return value of the methods.
+
+Similarly to properties, the TypeInfo instance has an array with methods (`TypeInfo::methods`) and an index to help iterate it (`TypeInfo::methodIndex`). 
+
+The **Method** object is not supposed to be directly used by the user in any capacity. Its only useful property from a user's perspective is the **MethodDef**, which similarly to TypeDef, contains the definition of a method:
+
+- `Type MethodDef::returnValue`: The return type of the Method (yes, bad naming :P)
+- `int MethodDef::argumentCount`: Number of arguments in the method.
+- `Type MethodDef::arguments[]`: Types of the different arguments of the Method, in the order of declaration.
+- `const char* MethodDef::name`: Name of the method.
+
+In this table, you can see how MethodDef can be used to define Methods:
+
+INSERT IMAGE OF THE TABLE IN THE MEMORY
+
+## Invoking methods
+
+Invoking methods is similar to retreiving values for a property from an instance. However, it usually needs more setup, since methods are more complex.
+
+The first thing you need is the name of the method and the pointer to an instance of the object that you want to call the method on. If the method has no arguments nor return value (void), calling it can be as simple as this:
+
+`myClassMetadata.Invoke(&myClass, "myMethod");`
+
+SUBSTITUTE FOR AN IMAGE
+
+However, if it is more complex, you will have to use the **MethodDataHolder**. This is an object contained in the TypeInfo instance which will hold void pointers to the arguments and return value of the method. When the method is invoked, Mirror will read the argument pointers in the MethodDataHolder as the appropiate type and pass them to the method, and then will write the return value in the memory pointed at by the return pointer.
+
+This object is designed so the user doesn't need to interact directly with its properties, therefore it has some methods that will ease the task of using it:
+
+- `MethodDataHolder::PushReturnPointer(void*)`: Mirror will write the return value of the method in this pointer
+- `MethodDataHolder::PushArgument(void*)`: Mirror will read the arguments in the order in which they were pushed and pass them to the method to execute it.
+
+Again, have in mind that Mirror trusts its user to be passing a pointer to the right kind of variable, since it is blindly casting void pointers to types.
+
+This might seem a little convoluted, but hopefully an exaple should make it clearer:
+
+IMAGE OF A COMPLEX METHOD BEING CALLED WITH MIRROR
+
+# Conclusion
+
+
+
+
+
+
 
 
 
