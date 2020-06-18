@@ -120,7 +120,17 @@ This might seem a little convoluted, but hopefully an exaple should make it clea
 
 IMAGE OF A COMPLEX METHOD BEING CALLED WITH MIRROR
 
-# Conclusion
+# What's next
+
+There is still some small extra nuanses when using mirror that I haven't explained yet, I encourage you to check out the PAGE WHICH I HAVEN'T MADE YET, or directly read the code in the Reflection.h file.
+
+HoweverWith the information given in this page, you should be able to use most of the features that Mirror has to offer. What you can achieve with it is up to you, remember that it is just a tool to make your life easier. 
+
+I'll be happy to check out whatever part of your project you have improved with Mirror, so feel free to, send me an eMail describing it to me! If you have any questions, please make use of GitHub issues, so everyone can benefit from them.
+
+Thank you for using Mirror!
+
+
 
 
 
