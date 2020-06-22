@@ -49,7 +49,7 @@ Now that you have your metadata object, is time to start using it! The TypeInfo 
 
 ## Property
 
-Let's see how you can use the TypeInfo instance to retrieve the properties of your object. Inside TypeInfo, you have an array of **Property** objects (`TypeInfo::properties`) and an integer that represents the amount of properties, so you can safely iterate said array (`TypeInfo::propertyIndex`).
+Let's see how you can use the TypeInfo instance to retrieve the properties of your object. Inside TypeInfo, you have an array of **Property** objects (`TypeInfo::properties`) and an integer that represents the amount of properties, so you can safely iterate said array (`TypeInfo::propertyCount`).
 
 The **Property** object contains a const char* with the name of said property (`Property::name`) and its type (`Property::type`), which is a **TypeDef** object. You also will see an integer with the offset in memory of this property (`Property::offset`), but you don't need to use it, the library will handle that for you.
 
@@ -84,7 +84,7 @@ Have in mind that all Mirror is doing is blindly reading a chunck of memory. Is 
 
 Mirror supports a limited version of method reflection, where only native types are supported, both for the arguments and return value of the methods.
 
-Similarly to properties, the TypeInfo instance has an array with methods (`TypeInfo::methods`) and an index to help iterate it (`TypeInfo::methodIndex`). 
+Similarly to properties, the TypeInfo instance has an array with methods (`TypeInfo::methods`) and an index to help iterate it (`TypeInfo::methodCount`). 
 
 The **Method** object is not supposed to be directly used by the user in any capacity. Its only useful property from a user's perspective is the **MethodDef**, which similarly to TypeDef, contains the definition of a method:
 
