@@ -112,7 +112,7 @@ This might seem a little convoluted, but hopefully an exaple should make it clea
 
 ## Overloaded methods
 
-Until now we have been calling methods using their names as an identifier. However, as you might already know, in C++ we can have two methods or functions with the same name but different parameters. This is known as **method overload**. If we happen to have two methods that are named equally, and call them only providing the name identifier, the first one to be declared will be the one that Mirror calls. How do we call the second one them?
+Until now we have been calling methods using their names as an identifier. However, as you might already know, in C++ we can have two methods or functions with the same name but different parameters. This is known as **method overload**. If we happen to have two methods that are named equally, and call them only providing the name identifier, the first one to be declared will be the one that Mirror calls. How do we call the second one then?
 
 "Invoke" has another version (ironically, an overloaded method), which instead of taking a string as the method identifier, accepts a **MethodDef**. Using this function you can allways assure that the right method will be called, the other one exists just for user confort.
 
