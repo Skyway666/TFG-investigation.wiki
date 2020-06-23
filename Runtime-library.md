@@ -4,7 +4,7 @@ If you are reading this page, you probably have been able to generate your refle
 
 In order to use the library, you need to first understand how the reflection data is being stored, and what tools are available to make use of said data. 
 
-This page is written with a litterated approach, to help the reader slowly get into the use of the library. If you are interested in the raw data and methods contained within the objects of the library, please head out to THIS PAGE WHICH I HAVEN'T MADE YET.
+This page is written with a litterated approach, to help the reader slowly get into the use of the library. If you are interested in the raw data and methods contained within the objects of the library, please head out to the [technical guide.](https://github.com/Skyway666/TFG-investigation/wiki/Technical-guide)
 
 # Registration
 
@@ -120,9 +120,21 @@ This might seem a little convoluted, but hopefully an exaple should make it clea
 
 IMAGE OF A COMPLEX METHOD BEING CALLED WITH MIRROR
 
+## Overloaded methods
+
+Until now we have been calling methods using their names as an identifier. However, as you might already know, in C++ we can have two methods or functions with the same name but different parameters. This is known as **method overload**. If we happen to have two methods that are named equally, and call them only providing the name identifier, the first one to be declared will be the one that Mirror calls. How do we call the second one them?
+
+"Invoke" has another version (ironically, an overloaded method), which instead of taking a string as the method identifier, accepts a **MethodDef**. Using this function you can allways assure that the right method will be called, the other one exists just for user confort.
+
+Here you have an example of how to call an overloaded method:
+
+INSERT IMAGE OF CALLING OVERLOADED METHOD
+
+
+
 # What's next
 
-There is still some small extra nuanses when using mirror that I haven't explained yet, I encourage you to check out the PAGE WHICH I HAVEN'T MADE YET, or directly read the code in the Reflection.h file.
+There is still some small extra nuanses when using mirror that I haven't explained yet, I encourage you to check out the [technical guide](https://github.com/Skyway666/TFG-investigation/wiki/Technical-guide), or directly read the code in the Reflection.h file.
 
 HoweverWith the information given in this page, you should be able to use most of the features that Mirror has to offer. What you can achieve with it is up to you, remember that it is just a tool to make your life easier. 
 
