@@ -137,8 +137,10 @@ Represents all the metadata of a C++ object.
 
 * `void getArrayValue(void* instance_ptr, const char* name, void* output_array)`: Given the name of a property and a pointer to an instance of the object that TypeInfo represents, copies said array into the memory pointed out by output_array.
 
+
 * `char* getStringValue(void* instance_ptr, const char* name)`: Given the name of a property and a pointer to an instance of the object that TypeInfo represents, retreives the char* value of said property.
 * `void* getPointerValue(void* instance_ptr, const char* name)`: Given the name of a property and a pointer to the instance of the object that TypeInfo represents, returns a void* with the pointer value of said property.
+
 
 * `void* getPropertyPointer`: Given the name of a property and a pointer to the instance of the object that TypeInfo represents, returns a void* to said property.
 
