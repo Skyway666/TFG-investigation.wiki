@@ -98,18 +98,18 @@ This represents the way to invoke reflected methods that Mirror uses.
 
 # MethodDataHolder
 
-# Definition
+## Definition
 
 This object represents a container of data which will be used when invoking methods.
 
-# Properties
+## Properties
 
 * `void* instancePointer`: Pointer to the object instance where the method will be called on.
 * `void* returnPointer`: Pointer to the variable where the return value of the object will be stored, after calling it.
 * `void* argumentPointers`: Array of pointers which value will be passed as arguments when calling the method.
 * `int argumentPointerCount`: Amount of argumentPointers stored.
 
-# Method
+## Method
 
 * `void PushReturnPointer(void*)`: Sets the returnPointer.
 * `void PushArgument(void*)`: Adds a pointer in the argumentPointers array.
