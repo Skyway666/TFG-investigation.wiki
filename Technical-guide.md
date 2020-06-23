@@ -61,7 +61,7 @@ This enum represents complex C++ types.
 * `operator==(TypeDef)`: Compares two TypeDef, returning true if all of their properties are the same.
 * `isArrayOf(TypeDef)`: Returns true if the TypeDef is an array of the TypeDef passed as argument, regardless of the arraySize.
 
-# Property
+# struct Property
 
 ## Description
 
@@ -77,7 +77,7 @@ Represents a property in a C++ object.
 
 * `Property(const char* name, int offset, TypeDef type)`: Initializes all the properties at once.
 
-# MethodDef
+# struct MethodDef
 
 ## Definition
 
@@ -95,7 +95,7 @@ Represents a C++ method.
 * `operator==(MethodDef)`: Returns true if all of the properties of the MethodDef are the same.
 * `clear()`: Sets all the properties of the MethodDef to their initialization value.
 
-# Method
+# struct Method
 
 ## Definition
 
@@ -106,7 +106,7 @@ This represents the way to invoke reflected methods that Mirror uses.
 * `void(*function_wrapper)(void)`: Pointer to the function wrapper of the method. *WARNING:* This is intended to be used only for internal purposes. If used, do at own risk.
 * `MethodDef def`: Definition of the method which will be called when invoking the function wrapper.
 
-# MethodDataHolder
+# struct MethodDataHolder
 
 ## Definition
 
@@ -124,7 +124,7 @@ This object represents a container of data which will be used when invoking meth
 * `void PushReturnPointer(void*)`: Sets the returnPointer.
 * `void PushArgument(void*)`: Adds a pointer in the argumentPointers array.
 
-# TypeInfo
+# class TypeInfo
 
 ## Definition
 
