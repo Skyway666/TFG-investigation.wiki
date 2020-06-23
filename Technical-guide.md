@@ -141,9 +141,13 @@ Represents all the metadata of a C++ object.
 
 ## Methods
 
-### Property type getters
+### Property type getter
 
-### Property getters
+* `TypeDef getPropertyType(const char* name)`: Given the name of a property, returns its type.
+
+### Property getter
+
+* `Property getPropertyType(const char* name)`: Given the name of a property, returns it.
 
 ### Value getters
 
@@ -152,13 +156,19 @@ Represents all the metadata of a C++ object.
 * `char getCharValue(void* instance_ptr, const char* name)`: Given the name of a property and a pointer to an instance of the object that TypeInfo represents, retreives the character value of said property.
 * `void getArrayValue(void* instance_ptr, const char* name, void* output_array)`: Given the name of a property and a pointer to an instance of the object that TypeInfo represents, copies said array into the memory pointed out by output_array.
 * `char* getStringValue(void* instance_ptr, const char* name)`: Given the name of a property and a pointer to an instance of the object that TypeInfo represents, retreives the char* value of said property.
-* `void* getPointerValue(void* instance_ptr, const char* name)`: Given the name of a property and a pointer to the instance of the object that TypeInfo represents, returns a void* with the pointer value of said property.
+* `void* getPointerValue(void* instance_ptr, const char* name)`: Given the name of a property and a pointer to the instance of the object that TypeInfo represents, returns the void* value of said property.
 * `void* getPropertyPointer`: Given the name of a property and a pointer to the instance of the object that TypeInfo represents, returns a void* to said property.
 
 
 ### Method getters
 
+* `Method getMethodByString(const char* name)`: Given a name, returns the first declared method with said name.
+* `Method getMethodByDef(MethodDef def)`: Given a method definition, returns the method which fits said definition.
+
 ### Invoke 
+
+* `void Invoke(void* instance_ptr, const char* name)`: Uses `getMethodByString` and calls the found method. It will use the parameters set in the `methodDataHolder` of the TypeInfo instance
+* `void Invoke(void* instance_ptr, MethodDef def)`: Uses `getMethodByDef` and calls the found method. It will use the parameters set in the `methodDataHolder` of the TypeInfo instance
 
 
 
