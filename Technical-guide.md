@@ -10,11 +10,11 @@ Last but not least, I recommend directly reading the code in Reflection.h, since
 
 - [Type](https://github.com/Skyway666/TFG-investigation/wiki/Technical-guide#enum-type)
 - [TypeDef](https://github.com/Skyway666/TFG-investigation/wiki/Technical-guide#struct-typedef)
-- Property
-- MethodDef
-- Method
-- MethodDataHolder
-- TypeInfo
+- [Property](https://github.com/Skyway666/TFG-investigation/wiki/Technical-guide#struct-property)
+- [MethodDef](https://github.com/Skyway666/TFG-investigation/wiki/Technical-guide#struct-methoddef)
+- [Method](https://github.com/Skyway666/TFG-investigation/wiki/Technical-guide#struct-method)
+- [MethodDataHolder](https://github.com/Skyway666/TFG-investigation/wiki/Technical-guide#struct-methoddataholder)
+- [TypeInfo](https://github.com/Skyway666/TFG-investigation/wiki/Technical-guide#class-typeinfo)
 
 # enum Type
 
