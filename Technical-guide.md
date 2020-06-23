@@ -9,7 +9,7 @@ Last but not least, I recommend directly reading the code in Reflection.h, since
 # Index
 
 - [Type](https://github.com/Skyway666/TFG-investigation/wiki/Technical-guide#enum-type)
-- [TypeDef](https://github.com/Skyway666/TFG-investigation/wiki/Technical-guide#typedef)
+- [TypeDef](https://github.com/Skyway666/TFG-investigation/wiki/Technical-guide#struct-typedef)
 - Property
 - MethodDef
 - Method
