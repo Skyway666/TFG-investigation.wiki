@@ -49,7 +49,7 @@ The **TypeDef** object is able to define most of the types in C++, including nat
 
 - `Type TypeDef::type`: The Type enum contains the native C++ types: VOID, INT, CHAR, BOOL and OBJECT.
 - `bool TypeDef::isPointer`: Weather the type is a pointer or not. Mirror does not support pointer nesting.
-- `int TypeDef::arraySize`: If the property is not an array, this will be set to -1. If it is, this integer indicates the size of the array.
+- `int TypeDef::arraySize`: If the property is not an array, this will be set to -1. If it is, this integer indicates the size of the array **in memory**.
 - `const char* TypeDef::objectName`: If the property is of Type::OBJECT, this variable will contain the name of said object (so you can look for its reflection data in case you need it). 
 
 In this tables, you can see some examples of how TypeDef can be used to define C++ types:
