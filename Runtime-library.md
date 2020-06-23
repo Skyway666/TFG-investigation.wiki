@@ -12,15 +12,7 @@ You need to "register" your classes in the reflection system, so they are initia
 
 Let's say you want to register "MyClass" for reflection. First you would need to include the "Reflection.h" header file. Afterwards call the function `registerMyClassForReflection()`. The library has already declared and defined it for you to use, using the name of your registered classes instead of "MyClass".
 
-`#include "Reflection.h"`
-
-`void main(){`
-
-  `registerMyClassForReflection();`
-
-`}`
-
-SUBSTITUTE WITH IMAGE
+![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Useage%201.PNG?raw=true)
 
 That's it!
 
@@ -37,9 +29,7 @@ What Mirror is actually generating, is not the full library, but the code that w
 
 In order to retrieve said instances, you'll need to call the static method `Mirror::getMetadataFor(const char*)` which belongs to the **Mirror** object and returns a pointer to the TypeInfo instance:
 
-`TypeInfo* myClassMetadata = Mirror::getMetadataFor("MyClass");`
-
-SUBSTITUTE WITH AN IMAGE
+![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Usage%202.PNG?raw=true)
 
 You can use this funcion at any point during execution as many times as you want. Is cheap on execution time and doesn't use up any amount of memory.
 
@@ -64,7 +54,8 @@ The **TypeDef** object is able to define most of the types in C++, including nat
 
 In this tables, you can see some examples of how TypeDef can be used to define C++ types:
 
-INSERT IMAGE OF TABLES IN MEMORY
+![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Usage%203.PNG?raw=true)
+![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Useage%204.PNG?raw=true)
 
 If you need the TypeDef of a property within your object, you can use `TypeInfo::getFieldType(const char*)` to retrieve it by name. This method does not return a container, so in case of overload it will return the first one declared in the object.
 
@@ -72,9 +63,9 @@ If you need the TypeDef of a property within your object, you can use `TypeInfo:
 
 Now we know how TypeInfo is the map of our object structure. But how can we navigate the memory of an instance? This is done by calling different methods on TypeInfo, and passing the definition of the property along a pointer to the instance that wants to be read:
 
-IMAGE OF AN EXAMPLE OF USE USING AN INSTANCE
+![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Usage%205.PNG?raw=true)
 
-_For more information, check the PAGE WHICH I HAVEN'T MADE YET_
+_For more information, check the [technical guide](https://github.com/Skyway666/TFG-investigation/wiki/Technical-guide)_
 
 Have in mind that all Mirror is doing is blindly reading a chunck of memory. Is the user's responsability to make sure that the type being retrieved corresponds to the variable being read. You can make sure of that by first retreiving the TypeDef of the wanted property, and then calling the appropiate function, depending on the value of TypeDef.
 
@@ -95,7 +86,7 @@ The **Method** object is not supposed to be directly used by the user in any cap
 
 In this table, you can see how MethodDef can be used to define Methods:
 
-INSERT IMAGE OF THE TABLE IN THE MEMORY
+![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Usage%206.PNG?raw=true)
 
 ## Invoking methods
 
@@ -103,9 +94,7 @@ Invoking methods is similar to retreiving values for a property from an instance
 
 The first thing you need is the name of the method and the pointer to an instance of the object that you want to call the method on. If the method has no arguments nor return value (void), calling it can be as simple as this:
 
-`myClassMetadata.Invoke(&myClass, "myMethod");`
-
-SUBSTITUTE FOR AN IMAGE
+![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Usage%207.PNG?raw=true)
 
 However, if it is more complex, you will have to use the **MethodDataHolder**. This is an object contained in the TypeInfo instance which will hold void pointers to the arguments and return value of the method. When the method is invoked, Mirror will read the argument pointers in the MethodDataHolder as the appropiate type and pass them to the method, and then will write the return value in the memory pointed at by the return pointer.
 
@@ -118,7 +107,8 @@ Again, have in mind that Mirror trusts its user to be passing a pointer to the r
 
 This might seem a little convoluted, but hopefully an exaple should make it clearer:
 
-IMAGE OF A COMPLEX METHOD BEING CALLED WITH MIRROR
+![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Usage%209.PNG?raw=true)
+![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Usage%208.PNG?raw=true)
 
 ## Overloaded methods
 
@@ -128,9 +118,8 @@ Until now we have been calling methods using their names as an identifier. Howev
 
 Here you have an example of how to call an overloaded method:
 
-INSERT IMAGE OF CALLING OVERLOADED METHOD
-
-
+![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Usage%2010.PNG?raw=true)
+![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Usage%2011.PNG?raw=true)
 
 # What's next
 
