@@ -57,7 +57,7 @@ In this tables, you can see some examples of how TypeDef can be used to define C
 ![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Usage%203.PNG?raw=true)
 ![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Useage%204.PNG?raw=true)
 
-If you need the TypeDef of a property within your object, you can use `TypeInfo::getFieldType(const char*)` to retrieve it by name. This method does not return a container, so in case of overload it will return the first one declared in the object.
+If you need the TypeDef of a property within your object, you can use `TypeInfo::getPropertyType(const char*)` to retrieve it by name. This method does not return a container, so in case of overload it will return the first one declared in the object.
 
 ## Retreiving values
 
