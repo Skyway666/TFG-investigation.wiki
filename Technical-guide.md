@@ -12,6 +12,15 @@ Last but not least, I recommend directly reading the code in Reflection.h, since
 
 This enum represents most of the basic types in C++.
 
+## Enum
+
+`* NULL_TYPE`
+`* VOID`
+`* INT`
+`* CHAR`
+`* BOOL`
+`* OBJECT`
+
 # struct TypeDef
 
 ## Description
