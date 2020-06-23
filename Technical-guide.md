@@ -14,12 +14,12 @@ This enum represents most of the basic types in C++.
 
 ## Enum
 
-`* NULL_TYPE`
-`* VOID`
-`* INT`
-`* CHAR`
-`* BOOL`
-`* OBJECT`
+* `NULL_TYPE`
+* `VOID`
+* `INT`
+* `CHAR`
+* `BOOL`
+* `OBJECT`
 
 # struct TypeDef
 
