@@ -8,19 +8,11 @@ Last but not least, I recommend directly reading the code in Reflection.h, since
 
 # enum Type
 
-## Definition
-
-INSERT IMAGE OF DEFINITION
-
 ## Description
 
 This enum represents most of the basic types in C++.
 
 # struct TypeDef
-
-## Definition
-
-INSERT IMAGE OF DEFINITION
 
 ## Description
 
