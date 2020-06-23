@@ -70,8 +70,8 @@ Have in mind that all Mirror is doing is blindly reading a chunck of memory. Is 
 
 The different value retreiver methods in **TypeInfo** handle most of the types supported. However, it is not possible to implement a method which returns any kind of object, therefore there is no `getObject(void* instance_ptr, const char* name)` method. In order to retrieve the value of an object, you could call `getPropertyPointer(void* instance_ptr, const char* name)`. This will return a void* to the property, and you can cast it to whatever you desire, including objects. If the object is set to be reflected by Mirror, you can also retrieve its metadata, and recursively reflect it until getting to the most basic variables. Advanced stuff :).
 
-![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Usage%2011.PNG?raw=true)
-_ **metadata** is the TypeInfo of the "father" object, **prop** is the Property that represents the object property, and **instancePointer** is a pointer to an instance of the type represented by **metadata**_
+![](https://github.com/Skyway666/TFG-investigation/blob/master/Wiki%20Images/Usage%2012.PNG?raw=true)
+_**metadata** is the TypeInfo of the "father" object, **prop** is the Property that represents the object property, and **instancePointer** is a pointer to an instance of the type represented by **metadata**_
 
 This, of course, applies for any type, so if you are experienced with C++ and casting, you don't need to use any method other that `gePropertyPointer` to retrieve values of an instance. 
 
