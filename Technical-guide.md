@@ -131,14 +131,15 @@ Represents all the metadata of a C++ object.
 
 ## Methods
 
-* `int getIntegerValue(void* instance_ptr, const char* name)`: Given the name of a property and an instance of the object that TypeInfo represents, retreives the integer value of said property.
-* `bool getBoolValue(void* instance_ptr, const char* name)`: Given the name of a property and an instance of the object that TypeInfo represents, retreives the bool value of said property.
-* `char getCharValue(void* instance_ptr, const char* name)`: Given the name of a property and an instance of the object that TypeInfo represents, retreives the character value of said property.
+* `int getIntegerValue(void* instance_ptr, const char* name)`: Given the name of a property and a pointer to an instance of the object that TypeInfo represents, retreives the integer value of said property.
+* `bool getBoolValue(void* instance_ptr, const char* name)`: Given the name of a property and a pointer to an instance of the object that TypeInfo represents, retreives the bool value of said property.
+* `char getCharValue(void* instance_ptr, const char* name)`: Given the name of a property and a pointer to an instance of the object that TypeInfo represents, retreives the character value of said property.
 
-* `void getArrayValue(void* instance_ptr, const char* name, TypeDef elementType, void* output_array)`: Given the name of a property, instance of the object that TypeInfo represents and the TypeDef that represents the type of the elements in the array, copies said array into the memory pointed out by output_array.
+* `void getArrayValue(void* instance_ptr, const char* name, void* output_array)`: Given the name of a property and a pointer to an instance of the object that TypeInfo represents, copies said array into the memory pointed out by output_array.
 
-* `char* getStringValue(void* instance_ptr, const char* name)`: Given the name of a property and an instance of the object that TypeInfo represents, retreives the char* value of said property.
-* `void* getObjectPointer(void* instance_ptr, const char* name, const char* objectName`: Given the name of a property, the name of its object type and a pointer to the instance of the object that TypeInfo represents, returns a void* pointing to said property.
-* `void* getPointerValue(void* instance_ptr, const char* name, Type type, const char* objectName = nullptr)`: Given the name of a property,  
+* `char* getStringValue(void* instance_ptr, const char* name)`: Given the name of a property and a pointer to an instance of the object that TypeInfo represents, retreives the char* value of said property.
+* `void* getPointerValue(void* instance_ptr, const char* name)`: Given the name of a property and a pointer to the instance of the object that TypeInfo represents, returns a void* with the pointer value of said property.
+
+* `void* getPropertyPointer`: Given the name of a property and a pointer to the instance of the object that TypeInfo represents, returns a void* to said property.
 
 
