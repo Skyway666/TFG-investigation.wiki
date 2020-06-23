@@ -116,5 +116,21 @@ This object represents a container of data which will be used when invoking meth
 
 # TypeInfo
 
+## Definition
+
+Represents all the metadata of a C++ object.
+
+## Properties
+
+* `const char* name`: Name of the object.
+* `int propertyCount`: Amount of properties in the object.
+* `Property properties[MAX_PROPERTIES]`: Array with all the properties of the object.
+* `int methodCount`: Amount of methods in the object.
+* `Method methods[MAX_METHODS]`: Array with all the Methods of the object.
+* `MethodDataHolder methodDataHolder`: Used by the TypeInfo instance when invoking methods.
+
+## Methods
+
+
 
 
