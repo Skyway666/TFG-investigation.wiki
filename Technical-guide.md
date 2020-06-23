@@ -33,7 +33,7 @@ This enum represents complex C++ types.
 * `bool isPointer`: Indicates if the variable is a pointer or not.
 * `const char* objectName`: If `type` is `Type::OBJECT`, this indicates the name of the object. Otherwise is set to `nullptr`.
 
-# Constructors
+## Constructors
 
 * `TypeDef(Type type)`: Basic variable.
 * `TypeDef(Type type, int arraySize)`: Array of basic variables.
@@ -45,7 +45,7 @@ This enum represents complex C++ types.
 * `TypeDef(Type type, const char* objectName, bool isPointer)`: Pointer to an object.
 * `TypeDef(Type type, const char* objectName, int arraySize, bool isPointer)`: Array of pointers to objects.
 
-# Methods
+## Methods
 
 * `operator==(TypeDef)`: Compares two TypeDef, returning true if all of their properties are the same.
 * `isArrayOf(TypeDef)`: Returns true if the TypeDef is an array of the TypeDef passed as argument, regardless of the arraySize.
