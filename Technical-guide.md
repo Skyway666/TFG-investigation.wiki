@@ -6,6 +6,16 @@ If this is your first time using Mirror, I recommend that you first read the [ru
 
 Last but not least, I recommend directly reading the code in Reflection.h, since variable naming makes the code quite self explanatory.
 
+# Index
+
+- [Type](https://github.com/Skyway666/TFG-investigation/wiki/Technical-guide/#enum Type)
+- TypeDef
+- Property
+- MethodDef
+- Method
+- MethodDataHolder
+- TypeInfo
+
 # enum Type
 
 ## Description
