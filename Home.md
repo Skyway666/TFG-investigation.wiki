@@ -21,7 +21,9 @@ As you can see, serialization is meant to make the coder's lives easier, saving 
 
 # How does Mirror work?
 
-Mirror is both a **library** and a **tool**. At first, you will need to run a program, which will parse the header files in your project and store the reflection data of your objects (properties and methods). Then, the same program will generate files with C++ code to be used in your project. Said code, when executed, will fill a set of C++ objects which will contain the reflection data, and you can retrieve it at runtime in your program.
+Mirror is both a **library** and a **tool**. At first, you will need to run a program, which will parse the header files in your project and store the reflection data of your objects (properties and methods). 
+
+Then, the same program will generate files with C++ code to be used in your project. Said code, when executed, will fill a set of C++ objects which will contain the reflection data, and you can retrieve it at runtime in your program.
 
 Parse C++, to generate C++ to reflect C++. All of it coded in C++.
 
