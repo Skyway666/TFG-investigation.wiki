@@ -1,6 +1,6 @@
 # Introduction
 
-Welcome to the Wiki of the Mirror Library, a reflection tool for C++ build by [Lucas García Mateu](https://github.com/Skyway666).
+Welcome to the Wiki of Mirror, a reflection tool for C++ build by [Lucas García Mateu](https://github.com/Skyway666).
 
 Mirror is a light weight tool, which parses the C++ headers in your code base to then generate C++ code which you can use in your program. It has been build as a Final Degree project for the Balcheor's degree in [Videogame Design and Development](https://www.citm.upc.edu/ing/estudis/graus-videojocs/).
 
@@ -18,6 +18,12 @@ Reflection in C++, allows us to treat objects as containers, taking advantage of
 - **Networking**: When we send information through the net, we only get raw memory if we are using C++, and we need to spend time making sense of it. With serialization, this process could also be sped up.
 
 As you can see, serialization is meant to make the coder's lives easier, saving time and leaving a cleaner and less verbose code.
+
+# How does Mirror work?
+
+Mirror is both a **library** and a **tool**. At first, you will need to run a program, which will parse the header files in your project and store the reflection data of your objects (properties and methods). Then, the same program will generate files with C++ code to be used in your project. Said code, when executed, will fill a set of C++ objects which will contain the reflection data, and you can retrieve it at runtime in your program.
+
+Parse C++, to generate C++ to reflect C++. All of it coded in C++.
 
 # Want to get started?
 
